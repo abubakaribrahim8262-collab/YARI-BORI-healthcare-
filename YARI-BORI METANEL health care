@@ -1,0 +1,43 @@
+yari-bori-metanel-healthcare/
+│
+├── index.html
+├── about.html
+├── services.html
+├── contact.html
+├── login.html
+├── dashboard.html
+│
+├── css/
+│   ├── style.css
+│   └── dashboard.css
+│
+├── js/
+│   ├── app.js
+│   ├── login.js
+│   └── dashboard.js
+│
+├── images/
+│   ├── logo.png
+│   ├── hero.jpg
+│   └── favicon.ico
+│
+├── backend/
+│   ├── server.js
+│   ├── package.json
+│   ├── .env
+│   ├── routes/
+│   │   ├── auth.js
+│   │   ├── patients.js
+│   │   ├── appointments.js
+│   │   └── pharmacy.js
+│   ├── models/
+│   │   ├── User.js
+│   │   ├── Patient.js
+│   │   └── Appointment.js
+│   └── config/
+│       └── database.js
+│
+├── database/
+│   └── hospital.sql
+│
+└── README.md
